@@ -1,0 +1,31 @@
+group,folder,embryo,file,imaging,background,area_px,um_per_px,pixel_size_source,area_mm2,major_axis_mm,touches_border,manual_edit,n_images,other_image_file,other_image_area_mm2,image_diff_pct
+Li (1821),1821-Li,e1,1821-e1.tif,plain,light,1265780,6.926407,OME,60.7259,11.615,False,True,1,,,
+Li (1821),1821-Li,e2,1821-e2.tif,plain,dark,1429800,6.926407,OME,68.5948,12.806,False,True,1,,,
+Li (1821),1821-Li,e3,1821-e3.tif,plain,dark,1432672,6.926407,OME,68.7326,12.798,False,True,1,,,
+Li (1821),1821-Li,e4,1821-e4.tif,plain,dark,1366680,6.926407,default,65.5666,12.042,False,True,1,,,
+Li (1821),1821-Li,e5,1821-e5.tif,plain,dark,1437660,6.926407,OME,68.9719,12.414,False,True,1,,,
+Li (1821),1821-Li,e6,1821-e6.tif,plain,dark,1435604,6.926407,OME,68.8733,12.758,False,True,1,,,
+Li (1821),1821-Li,e7,1821-e7.tif,plain,dark,1432268,6.926407,OME,68.7132,12.536,False,True,1,,,
+Saline control (1825),1825-SalineControl,e1,1825-e1.tif,plain,dark,1225864,6.926407,OME,58.811,11.433,False,False,1,,,
+Saline control (1825),1825-SalineControl,e2,1825-e2.tif,plain,dark,1222192,6.926407,OME,58.6348,11.649,False,True,1,,,
+Saline control (1825),1825-SalineControl,e3,1825-e3.tif,plain,dark,1336040,6.926407,OME,64.0967,12.247,False,True,1,,,
+Saline control (1825),1825-SalineControl,e4,1825-e4.tif,plain,dark,1388668,6.926407,OME,66.6215,12.528,False,True,1,,,
+Saline control (1825),1825-SalineControl,e5,1825-e5.tif,plain,dark,1411032,6.926407,OME,67.6944,12.36,False,True,1,,,
+Saline control (1825),1825-SalineControl,e6,1825-e6.tif,plain,dark,1328800,6.926407,OME,63.7493,12.112,False,True,1,,,
+Saline control (1825),1825-SalineControl,e7,1825-e7.tif,plain,dark,1389452,6.926407,OME,66.6591,12.694,False,True,1,,,
+Control (4.22.25),4.22.25-control,e1,E1.tif,plain,dark,1564456,6.926407,OME,75.055,12.962,False,False,1,,,
+Control (4.22.25),4.22.25-control,e2,E2.tif,plain,dark,1600904,6.926407,OME,76.8036,13.176,False,True,1,,,
+Control (4.22.25),4.22.25-control,e3,E3.tif,plain,dark,1737132,6.926407,OME,83.3391,13.533,False,True,1,,,
+Control (4.22.25),4.22.25-control,e4,E4.tif,plain,dark,1562820,6.926407,OME,74.9765,12.754,False,True,1,,,
+Control (4.22.25),4.22.25-control,e5,E5.tif,plain,dark,1606624,6.926407,OME,77.078,13.197,False,True,1,,,
+Control (4.22.25),4.22.25-control,e6,E6.tif,plain,dark,1573604,6.926407,OME,75.4938,13.346,False,True,1,,,
+Control (4.22.25),4.22.25-control,e7,E7.tif,plain,dark,1616016,6.926407,OME,77.5286,13.462,False,True,1,,,
+Control (4.22.25),4.22.25-control,e8,E8.tif,plain,dark,1504804,6.926407,OME,72.1931,12.862,False,True,1,,,
+Li (1808),mom1808-Li,e1,1808-E1.tif,plain,light,1388920,6.926407,OME,66.6336,11.743,False,True,1,,,
+Li (1808),mom1808-Li,e2,1808-E2df.tif,darkfield,light,1407608,6.926407,OME,67.5302,11.978,False,True,2,1808-E2.tif,67.3828,0.22
+Li (1808),mom1808-Li,e3,1808-E3df.tif,darkfield,dark,1325276,6.926407,OME,63.5803,11.778,False,True,2,1808-E3.tif,62.2984,2.04
+Li (1808),mom1808-Li,e4,1808-E4df.tif,darkfield,dark,1390884,6.926407,OME,66.7278,12.208,False,True,2,1808-E4.tif,66.4998,0.34
+Li (1808),mom1808-Li,e5,1808-E5df.tif,darkfield,dark,1473744,6.926407,OME,70.703,12.508,False,True,2,1808-E5.tif,69.0103,2.42
+Li (1809),mom1809-Li,e1,1809-e1df.tif,darkfield,dark,1161304,6.926407,OME,55.7137,11.187,False,True,2,1809-e1.tif,54.8901,1.49
+Li (1809),mom1809-Li,e2,1809-e2df.tif,darkfield,dark,1207768,6.926407,OME,57.9428,11.32,False,False,2,1809-e2.tif,57.9081,0.06
+Li (1809),mom1809-Li,e3,1809-e3df.tif,darkfield,dark,1226588,6.926407,OME,58.8457,11.49,False,True,2,1809-e3.tif,57.2324,2.78

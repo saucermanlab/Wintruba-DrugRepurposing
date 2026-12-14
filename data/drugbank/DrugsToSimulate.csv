@@ -1,0 +1,82 @@
+Drug,IsAgonist,AgonistTargetGeneID,AgonistTarget,AgonistTargetIndex,IsAntagonist,AntagonistTargetGeneID,AntagonistTarget,AntagonistTargetIndex,DrugApproved,DrugAction
+Abemaciclib,No,,,,Yes,CDK4,CyclinDCDK4,21,Yes,Competitive
+Acetylsalicylic acid,Yes,TP53,p53,61,No,,,,Yes,Competitive
+Adagrasib,No,,,,Yes,KRAS,Ras,70,Yes,Competitive
+Adavosertib,No,,,,Yes,WEE1,Wee1,84,No,Competitive
+Afatinib,No,,,,Yes,ERBB2,ErbB,29,Yes,Competitive
+Alisertib,No,,,,Yes,AURKA,AurkABora,8,No,Competitive
+Alpelisib,No,,,,Yes,PIK3CA,PI3K,63,Yes,Competitive
+Alsterpaullone,No,,,,Yes,CDK1,CyclinBCDK1,20,No,Competitive
+Alvocidib,No,,,,Yes,CDK2,CyclinACDK2,19,No,Competitive
+Arsenic trioxide,Yes,MAPK1;AKT1,ERK;AKT,30;2,Yes,CCND1,CyclinDCDK4,21,Yes,Competitive
+Avotaciclib,No,,,,Yes,CDK1,CyclinBCDK1,20,No,Competitive
+BMS-754807,No,,,,Yes,IGF1R,IGFR,41,No,Competitive
+Belumosudil,No,,,,Yes,ROCK1,Rock1,75,Yes,Competitive
+Binimetinib,No,,,,Yes,MAP2K2;MAP2K1,MEK12,45,Yes,Competitive
+Bosutinib,No,,,,Yes,MAP2K1;MAP2K2,MEK12,45,Yes,Competitive
+Botulinum toxin type A,No,,,,Yes,RHOB,Rho,72,Yes,Competitive
+Brigatinib,No,,,,Yes,ERBB2;IGF1R,ErbB;IGFR,29;41,Yes,Competitive
+Bryostatin 1,No,,,,Yes,CCND1,CyclinDCDK4,21,No,Competitive
+Caffeine,No,,,,Yes,PIK3CB;PIK3CA;ATM;PIK3CD,PI3K;ATRATM,63;5,Yes,Competitive
+Capivasertib,No,,,,Yes,AKT1;AKT2;AKT3,AKT,2,Yes,Competitive
+Ceralasertib,No,,,,Yes,ATR,ATRATM,5,No,Competitive
+Cobimetinib,No,,,,Yes,MAP2K1,MEK12,45,Yes,Competitive
+Copanlisib,No,,,,Yes,PIK3CD;PIK3CA;PIK3CB,PI3K,63,Yes,Competitive
+Doconexent,No,,,,Yes,MYC,cMyc,17,No,Competitive
+Duvelisib,No,,,,Yes,PIK3CD,PI3K,63,Yes,Competitive
+Ellagic acid,No,,,,Yes,PRKACA,PKA,64,No,Competitive
+Encorafenib,No,,,,Yes,CCND1,CyclinDCDK4,21,Yes,Competitive
+Erdafitinib,No,,,,Yes,FGFR1;FGFR2;FGFR3;FGFR4,FGFR,34,Yes,Competitive
+Fostamatinib,No,,,,Yes,FGFR2;PLK1;FGFR3;MAP2K3;HIPK2;PRKACA;PIK3CD;Lats1;MAPK14;MAP2K6;MAP2K2;GSK3B;WEE1;AURKB;AURKA;CHEK1;ERBB2;CDK4;FGFR1;CDK1;CHEK2,FGFR;PLK1;MEK36;HIPK2;PKA;PI3K;Lats1;p38;MEK12;GSK3B;Wee1;AurB;AurkABora;Chk1Chk2;ErbB;CyclinDCDK4;CyclinBCDK1,34;66;46;37;64;63;43;60;45;36;84;6;8;15;29;21;20,Yes,Competitive
+Futibatinib,No,,,,Yes,FGFR2;FGFR1;FGFR3;FGFR4,FGFR,34,Yes,Competitive
+Hydroxyfasudil,No,,,,Yes,ROCK1,Rock1,75,No,Competitive
+Hymenialdisine,No,,,,Yes,CDK2,CyclinACDK2,19,No,Competitive
+Idelalisib,No,,,,Yes,PIK3CD,PI3K,63,Yes,Competitive
+Indirubin-3'-monoxime,No,,,,Yes,CDK2,CyclinACDK2,19,No,Competitive
+Infigratinib,No,,,,Yes,FGFR2;FGFR4;FGFR1;FGFR3,FGFR,34,Yes,Competitive
+KIN-3248,No,,,,Yes,FGFR3;FGFR2,FGFR,34,No,Competitive
+KW-2450 free base,No,,,,Yes,IGF1R,IGFR,41,No,Competitive
+LY-2608204,No,,,,Yes,CHEK1,Chk1Chk2,15,No,Competitive
+Lapatinib,No,,,,Yes,ERBB2,ErbB,29,Yes,Competitive
+Leniolisib,No,,,,Yes,PIK3CD,PI3K,63,Yes,Competitive
+Lenvatinib,No,,,,Yes,FGFR3;FGFR2;FGFR4;FGFR1,FGFR,34,Yes,Competitive
+Linsitinib,No,,,,Yes,IGF1R,IGFR,41,No,Competitive
+Lithium cation,No,,,,Yes,GSK3B,GSK3B,36,No,Competitive
+Margetuximab,No,,,,Yes,ERBB2,ErbB,29,No,Competitive
+Mecasermin,Yes,IGF1R,IGFR,41,No,,,,Yes,Competitive
+Mecasermin rinfabate,Yes,IGF1R,IGFR,41,No,,,,No,Competitive
+Nadroparin,No,,,,Yes,MYC,cMyc,17,No,Competitive
+Nandrolone decanoate,Yes,IGF1R,IGFR,41,No,,,,No,Competitive
+Netarsudil,No,,,,Yes,ROCK1,Rock1,75,Yes,Competitive
+Nintedanib,No,,,,Yes,FGFR2;FGFR3;FGFR1,FGFR,34,Yes,Competitive
+Olomoucine,No,,,,Yes,CDK2,CyclinACDK2,19,No,Competitive
+PF-477736,No,,,,Yes,CHEK1,Chk1Chk2,15,No,Competitive
+Palbociclib,No,,,,Yes,CDK4,CyclinDCDK4,21,Yes,Competitive
+Palifermin,Yes,FGFR1;FGFR2,FGFR,34,No,,,,Yes,Competitive
+Pazopanib,No,,,,Yes,FGFR3,FGFR,34,Yes,Competitive
+Pemigatinib,No,,,,Yes,FGFR3;FGFR2;FGFR4;FGFR1,FGFR,34,Yes,Competitive
+Pentosan polysulfate,No,,,,Yes,FGF2,FGF2,32,Yes,Competitive
+Ponatinib,No,,,,Yes,FGFR3;FGFR2;FGFR1;FGFR4,FGFR,34,Yes,Competitive
+Pralsetinib,No,,,,Yes,FGFR1;FGFR2,FGFR,34,Yes,Competitive
+Prexasertib,No,,,,Yes,CHEK1,Chk1Chk2,15,No,Competitive
+Purvalanol,No,,,,Yes,MAPK1,ERK,30,No,Competitive
+Regorafenib,No,,,,Yes,FGFR2;FGFR1,FGFR,34,Yes,Competitive
+Resveratrol,No,,,,Yes,AKT1,AKT,2,No,Competitive
+Ribociclib,No,,,,Yes,CDK4,CyclinDCDK4,21,Yes,Competitive
+Ripasudil,No,,,,Yes,ROCK1,Rock1,75,No,Competitive
+SU9516,No,,,,Yes,CDK2,CyclinACDK2,19,No,Competitive
+Selpercatinib,No,,,,Yes,FGFR2;FGFR3;FGFR1,FGFR,34,Yes,Competitive
+Selumetinib,No,,,,Yes,MAP2K2;MAP2K1,MEK12,45,Yes,Competitive
+Sorafenib,No,,,,Yes,FGFR1,FGFR,34,Yes,Competitive
+Sotorasib,No,,,,Yes,KRAS,Ras,70,Yes,Competitive
+Sucralfate,Yes,FGF2,FGF2,32,No,,,,Yes,Competitive
+TAK-901,No,,,,Yes,AURKB,AurB,6,No,Competitive
+TG100-115,No,,,,Yes,PIK3CD,PI3K,63,No,Competitive
+Tideglusib,No,,,,Yes,GSK3B,GSK3B,36,No,Competitive
+Tivozanib,No,,,,Yes,FGFR1,FGFR,34,Yes,Competitive
+Trametinib,No,,,,Yes,MAP2K2;MAP2K1,MEK12,45,Yes,Competitive
+Trilaciclib,No,,,,Yes,CDK4;CDK2,CyclinDCDK4;CyclinACDK2,21;19,Yes,Competitive
+Ulixertinib,No,,,,Yes,MAPK1,ERK,30,No,Competitive
+Umbralisib,No,,,,Yes,PIK3CD,PI3K,63,Yes,Competitive
+Volasertib,No,,,,Yes,PLK1,PLK1,66,No,Competitive
+Zanubrutinib,No,,,,Yes,ERBB2,ErbB,29,Yes,Competitive

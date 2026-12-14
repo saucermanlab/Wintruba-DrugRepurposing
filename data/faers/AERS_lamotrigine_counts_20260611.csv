@@ -1,0 +1,92 @@
+Adverse Events,Reports,children males,young adult males,adult males,elderly males,age unspecified males,children females,young adult females,adult females,elderly females,age unspecified females,children gender unspecified,young adults gender unspecified,adults gender unspecified,elderly gender unspecified,age unspecified gender unspecified,children all,young adults all,adults all,elderly all,age unspecified all,males all,females all,gender unspecified all,all
+Unique Patients:,,"4,324","3,816","19,055","4,468","10,346","4,108","8,754","45,137","7,632","22,706",302.0,211.0,594.0,79.0,"15,525","8,734","12,781","64,788","12,179","48,577","42,009","88,337","16,711","147,059"
+ventricular septal defect,"9,109",117,,3,,65,81,1,5,,78,8.0,,7.0,,115,206,1,15,,258,185,165,130,480
+atrial septal defect,"12,573",237,,4,,103,140,,8,,101,4.0,,2.0,,142,381,,14,,346,344,249,148,741
+coarctation of the aorta,"1,697",23,,1,,18,16,,1,,15,1.0,,4.0,,26,40,,6,,59,42,32,31,105
+patent ductus arteriosus,"6,262",88,,,,46,46,,3,,40,,,,,63,134,,3,,149,134,89,63,286
+cardiac steatosis,84,,1,,,,,,4,,,,,,,1,,1,4,,1,1,4,1,6
+cardiomyopathy,"18,108",1,5,39,6,5,2,5,34,1,11,,,2.0,,11,3,10,75,7,27,56,53,13,122
+stress cardiomyopathy,"5,578",,,,,,,5,50,8,3,,,,,10,,5,50,8,13,,66,10,76
+cardiomegaly,"19,481",1,2,41,5,6,10,3,18,9,8,,,1.0,,2,11,5,60,14,16,55,48,3,106
+hypoplastic left heart syndrome,"1,278",,,,,26,,1,,,3,1.0,,,,17,1,1,,,46,26,4,18,48
+fallot's tetralogy,"1,802",1,2,,,10,9,,,,2,,,,,15,10,2,,,27,13,11,15,39
+cardiac septal defect,"1,033",3,,1,,1,6,,1,,4,,,,,15,9,,2,,20,5,11,15,31
+left ventricular hypertrophy,"6,130",,,17,6,6,2,,5,,1,1.0,,1.0,,6,3,,23,6,13,29,8,8,45
+transposition of the great vessels,"1,528",4,,,,14,1,,,,2,,,2.0,,11,5,,2,,27,18,3,13,34
+hypertrophic cardiomyopathy,"1,832",,,8,4,1,,,6,,,,,,,2,,,14,4,3,13,6,2,21
+cardiac malposition,161,1,,,,,6,,,,2,,,,,3,7,,,,5,1,8,3,12
+cardiac aneurysm,"1,316",,,1,,1,4,,,,19,,,,,12,4,,1,,32,2,23,12,37
+congenital cardiovascular anomaly,"1,287",,,,,2,,,1,,1,3.0,,2.0,,17,3,,3,,20,2,2,22,26
+bicuspid aortic valve,891,1,,,,13,6,,,,,,,,,5,7,,,,18,14,6,5,25
+parachute mitral valve,22,,,,,,7,,,,3,,,,,1,7,,,,4,,10,1,11
+myocardial fibrosis,937,,1,3,,,,,5,,,,,,,2,,1,8,,2,4,5,2,11
+congenital aortic stenosis,447,,,,,8,2,,,,2,,,,,3,2,,,,13,8,4,3,15
+pulmonary valve stenosis congenital,672,15,,,,1,2,,,,3,,,,,4,17,,,,8,16,5,4,25
+left ventricular dysfunction,"8,152",,1,11,7,,,,11,,3,,,,,2,,1,22,7,5,19,14,2,35
+dextrocardia,309,,,,,,2,,,,2,,,,,14,2,,,,16,,4,14,18
+congenital pulmonary valve atresia,374,3,,,,5,,,,,,,,,,12,3,,,,17,8,,12,20
+persistent left superior vena cava,130,,,,,,6,,,,2,,,,,3,6,,,,5,,8,3,11
+atrioventricular septal defect,670,,,,,6,1,,,,2,,,,,5,1,,,,13,6,3,5,14
+congenital aortic atresia,139,,,,,7,,,,,,1.0,,,,4,1,,,,11,7,,5,12
+congenital aortic valve stenosis,216,,,,,,7,,,,4,,,,,1,7,,,,5,,11,1,12
+peripartum cardiomyopathy,193,,,,,,,1,3,,,,,,,1,,1,3,,1,,4,1,5
+cardiac septal hypertrophy,261,18,,,,2,,,,,,,,,,2,18,,,,4,20,,2,22
+left atrial dilatation,"2,112",,,1,,1,,,13,6,1,,,,,,,,14,6,2,2,20,,22
+atrial hypertrophy,143,,,,,,,1,,,2,,,,,,,1,,,2,,3,,3
+ventricular hypoplasia,532,,,,,2,,,,,3,,,,,5,,,,,10,2,3,5,10
+double outlet right ventricle,599,9,,,,6,,,,,,,,,,3,9,,,,9,15,,3,18
+atrial enlargement,261,,,,,,,,4,,,,,,,1,,,4,,1,,4,1,5
+dilatation ventricular,"3,512",,,3,3,1,3,4,2,,3,,,,,,3,4,5,3,4,7,12,,19
+right ventricular hypertrophy,"1,605",3,,2,,,,,1,,,,,,,6,3,,3,,6,5,1,6,12
+congestive cardiomyopathy,"5,798",,,11,,3,,,6,1,,,,,,2,,,17,1,5,14,7,2,23
+congenital tricuspid valve atresia,309,3,,,,5,,,,,,,,,,1,3,,,,6,8,,1,9
+aorta hypoplasia,414,,,,,1,,,,,1,,,,,5,,,,,7,1,1,5,7
+right aortic arch,268,,,,,,,,,,,,,,,16,,,,,16,,,16,16
+congenital aortic anomaly,307,3,,,,5,,,,,,,,,,,3,,,,5,8,,,8
+ventricular dysfunction,"3,349",,,3,,,,4,5,,,,,,,1,,4,8,,1,3,9,1,13
+left atrial hypertrophy,65,,,1,,,,,,,,,,,,1,,,1,,1,1,,1,2
+diastolic dysfunction,"4,258",,,4,4,1,,,6,1,,,,,,,,,10,5,1,9,7,,16
+ventricular hypertrophy,"4,395",1,2,2,,4,,,2,1,1,,,,,,1,2,4,1,5,9,4,,13
+cardiomyopathy acute,220,,,,,1,,2,,,,,,,,,,2,,,1,1,2,,3
+left atrial enlargement,515,,,2,,,,,,,2,,,,,,,,2,,2,2,2,,4
+interruption of aortic arch,121,,,,,2,,,,,,,,,,1,,,,,3,2,,1,3
+double inlet left ventricle,15,,,,,,,,,,,,,,,3,,,,,3,,,3,3
+ventricular hypokinesia,"4,182",,1,1,,,1,,2,,2,,,,,1,1,1,3,,3,2,5,1,8
+rhabdomyoma,71,2,,,,1,,,,,,,,,,,2,,,,1,3,,,3
+congenital mitral valve incompetence,202,8,,,,1,,,,,,,,,,,8,,,,1,9,,,9
+congenital pulmonary valve disorder,209,1,,,,,,,,,,,,,,2,1,,,,2,1,,2,3
+aortic valve atresia,104,,,,,3,,,,,,,,,,,,,,,3,3,,,3
+aberrant aortic arch,38,,,,,,,,,,2,,,,,,,,,,2,,2,,2
+ventricular hyperkinesia,120,,,,,,,,2,,,,,,,,,,2,,,,2,,2
+ebstein's anomaly,252,1,,,,,,,,,,,,,,2,1,,,,2,1,,2,3
+ischaemic cardiomyopathy,"4,361",,,1,7,2,,,3,,,,,,,,,,4,7,2,10,3,,13
+right-to-left cardiac shunt,251,,,,,,,,,,3,,,,,,,,,,3,,3,,3
+congenital great vessel anomaly,68,,,,,2,,,,,,,,,,,,,,,2,2,,,2
+corrected transposition of great vessels,21,,,,,,,,,,1,,,,,,,,,,1,,1,,1
+newborn persistent pulmonary hypertension,253,7,,,,,,,1,,,,,,,,7,,1,,,7,1,,8
+ventricular dyskinesia,276,,1,,,1,,,,,,,,,,,,1,,,1,2,,,2
+right ventricular dilatation,655,,,,,,,,2,,,,,,,1,,,2,,1,,2,1,3
+congenital heart valve disorder,466,1,,,,,,,,,2,,,,,,1,,,,2,1,2,,3
+shone complex,137,,,,,,1,,,,1,,,,,,1,,,,1,,2,,2
+acquired cardiac septal defect,68,,,,,,,,1,,,,,,,,,,1,,,,1,,1
+right atrial enlargement,256,,,,,,,,,,2,,,,,,,,,,2,,2,,2
+bicuspid pulmonary valve,33,,,,,1,,,,,,,,,,,,,,,1,1,,,1
+cardiomyopathy alcoholic,69,,,1,,,,,,,,,,,,,,,1,,,1,,,1
+congenital tricuspid valve incompetence,237,,,,,,1,,,,,,,,,1,1,,,,1,,1,1,2
+cardiac sarcoidosis,191,,,,,,,1,,,,,,,,,,1,,,,,1,,1
+left ventricular enlargement,274,,,,2,,,,,,,,,,,,,,,2,,2,,,2
+left-to-right cardiac shunt,493,3,,,,1,,,,,,,,,,,3,,,,1,4,,,4
+viral cardiomyopathy,95,,,1,,,,,,,,,,,,,,,1,,,1,,,1
+myoglobinuria,759,,2,,1,,,,,,,,,,,,,2,,1,,3,,,3
+right atrial dilatation,936,,,,,,,,2,,,,,,,,,,2,,,,2,,2
+univentricular heart,197,,,,,,,,,,1,,,,,,,,,,1,,1,,1
+multiple cardiac defects,175,,,,,,,,,,,,,,,1,,,,,1,,,1,1
+cardiac hypertrophy,"1,415",,,,1,,,,,,1,,,,,,,,,1,1,1,1,,2
+myocardial necrosis,254,,,,1,,,,,,,,,,,,,,,1,,1,,,1
+right ventricular dysfunction,"1,126",,1,,,,,,1,,,,,,,,,1,1,,,1,1,,2
+left ventricle outflow tract obstruction,398,,,,1,,,,,,,,,,,,,,,1,,1,,,1
+persistent foetal circulation,"1,320",,,,,,,,,,1,1.0,,,,,1,,,,1,,1,1,2
+cardiac amyloidosis,"1,073",,,1,,,,,,,,,,,,,,,1,,,1,,,1
+truncus arteriosus persistent,358,,,,,,,,,,,,,,,1,,,,,1,,,1,1
+dilatation atrial,"2,120",,,,,,,,,,1,,,,,,,,,,1,,1,,1
+systolic dysfunction,"1,185",,,1,,,,,,,,,,,,,,,1,,,1,,,1
